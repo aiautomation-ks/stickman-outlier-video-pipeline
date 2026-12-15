@@ -1,0 +1,5 @@
+name: stickman_outlier_video_pipeline
+title: Stickman Outlier Video Pipeline
+description: Research outlier short videos from small channels, extract the pattern, and produce original stickman plus motion graphics videos with a living world layer, then measure and feed results back into research.
+category: Work and knowledge
+include_in_prompt: true
